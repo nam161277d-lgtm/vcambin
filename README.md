@@ -57,7 +57,7 @@ ssh root@设备IP "killall -9 SpringBoard"
 
 - iOS 14.0+
 - 越狱环境（unc0ver / checkra1n / Dopamine / palera1n）
-- 或 TrollStore
+- 或 TrollStores
 
 ## 技术栈
 
